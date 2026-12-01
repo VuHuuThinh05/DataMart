@@ -1,0 +1,36 @@
+SCOPE: causal_data = first 2,000,000 records
+Other seven baseline CSVs: full source. Promotion sample is NOT representative.
+  SAMPLE causal_data: 250,000/2,000,000 records
+  SAMPLE causal_data: 500,000/2,000,000 records
+  SAMPLE causal_data: 750,000/2,000,000 records
+  SAMPLE causal_data: 1,000,000/2,000,000 records
+  SAMPLE causal_data: 1,250,000/2,000,000 records
+  SAMPLE causal_data: 1,500,000/2,000,000 records
+  SAMPLE causal_data: 1,750,000/2,000,000 records
+  SAMPLE causal_data: 2,000,000/2,000,000 records
+  SAMPLE ready: 2,000,000 records; original CSV unchanged
+raw/stg:product.csv
+  REUSE product.csv: committed raw/stg; no COPY
+DONE raw/stg:product.csv (0.0s)
+raw/stg:hh_demographic.csv
+  REUSE hh_demographic.csv: committed raw/stg; no COPY
+DONE raw/stg:hh_demographic.csv (0.0s)
+raw/stg:campaign_desc.csv
+  REUSE campaign_desc.csv: committed raw/stg; no COPY
+DONE raw/stg:campaign_desc.csv (0.0s)
+raw/stg:campaign_table.csv
+  REUSE campaign_table.csv: committed raw/stg; no COPY
+DONE raw/stg:campaign_table.csv (0.0s)
+raw/stg:coupon.csv
+  REUSE coupon.csv: committed raw/stg; no COPY
+DONE raw/stg:coupon.csv (0.0s)
+raw/stg:coupon_redempt.csv
+  REUSE coupon_redempt.csv: committed raw/stg; no COPY
+DONE raw/stg:coupon_redempt.csv (0.0s)
+raw/stg:transaction_data.csv
+  REUSE transaction_data.csv: committed raw/stg; no COPY
+DONE raw/stg:transaction_data.csv (0.0s)
+raw/stg:causal_data.csv
+  REUSE causal_data.csv: committed raw/stg; no COPY
+DONE raw/stg:causal_data.csv (0.0s)
+SKIPPED 90642d5f790544e0a45fb23b83191966

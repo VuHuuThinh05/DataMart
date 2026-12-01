@@ -1,0 +1,52 @@
+[
+  {
+    "page": "Bán hàng",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "Khách hàng theo hộ gia đình",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "Chương trình ưu đãi",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "Sản phẩm và quảng cáo",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "Chất lượng dữ liệu",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "Sơ đồ kho dữ liệu",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "Lịch sử cập nhật dữ liệu",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "Đo tốc độ truy vấn",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "RFM published rfm_v1",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "Empty product filter",
+    "passed": true,
+    "errors": []
+  }
+]

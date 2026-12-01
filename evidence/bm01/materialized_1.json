@@ -1,0 +1,77 @@
+[
+  {
+    "Plan": {
+      "Node Type": "Sort",
+      "Parallel Aware": false,
+      "Async Capable": false,
+      "Startup Cost": 201.34,
+      "Total Cost": 207.7,
+      "Plan Rows": 2544,
+      "Plan Width": 28,
+      "Actual Startup Time": 0.458,
+      "Actual Total Time": 0.567,
+      "Actual Rows": 2544,
+      "Actual Loops": 1,
+      "Sort Key": [
+        "week_no",
+        "department"
+      ],
+      "Sort Method": "quicksort",
+      "Sort Space Used": 238,
+      "Sort Space Type": "Memory",
+      "Shared Hit Blocks": 32,
+      "Shared Read Blocks": 0,
+      "Shared Dirtied Blocks": 0,
+      "Shared Written Blocks": 0,
+      "Local Hit Blocks": 0,
+      "Local Read Blocks": 0,
+      "Local Dirtied Blocks": 0,
+      "Local Written Blocks": 0,
+      "Temp Read Blocks": 0,
+      "Temp Written Blocks": 0,
+      "Plans": [
+        {
+          "Node Type": "Seq Scan",
+          "Parent Relationship": "Outer",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Relation Name": "sales_week_department",
+          "Alias": "sales_week_department",
+          "Startup Cost": 0.0,
+          "Total Cost": 57.44,
+          "Plan Rows": 2544,
+          "Plan Width": 28,
+          "Actual Startup Time": 0.008,
+          "Actual Total Time": 0.162,
+          "Actual Rows": 2544,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 32,
+          "Shared Read Blocks": 0,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        }
+      ]
+    },
+    "Planning": {
+      "Shared Hit Blocks": 0,
+      "Shared Read Blocks": 0,
+      "Shared Dirtied Blocks": 0,
+      "Shared Written Blocks": 0,
+      "Local Hit Blocks": 0,
+      "Local Read Blocks": 0,
+      "Local Dirtied Blocks": 0,
+      "Local Written Blocks": 0,
+      "Temp Read Blocks": 0,
+      "Temp Written Blocks": 0
+    },
+    "Planning Time": 0.037,
+    "Triggers": [],
+    "Execution Time": 0.663
+  }
+]

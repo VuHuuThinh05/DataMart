@@ -1,0 +1,19 @@
+# Dữ liệu nguồn
+/Data/
+
+# Thông tin cấu hình riêng
+.env
+.env.*
+!.env.example
+
+# Cache và môi trường Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# File sinh ra khi chạy
+/backups/
+/fixtures/
+/compose.clean.generated.yaml

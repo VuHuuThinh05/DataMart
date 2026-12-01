@@ -1,0 +1,58 @@
+{
+  "engine": "PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "scope": "isolated SQL fixture, rollback",
+  "checks": [
+    {
+      "check": "T14_one_row_per_stable_household_with_scd2",
+      "passed": true
+    },
+    {
+      "check": "window_inclusive_347_711",
+      "passed": true
+    },
+    {
+      "check": "inactive_previous_purchase_and_never_bought",
+      "passed": true
+    },
+    {
+      "check": "zero_value_baskets_retained",
+      "passed": true
+    },
+    {
+      "check": "T15_percentile_ties_recency",
+      "passed": true
+    },
+    {
+      "check": "T15_percentile_ties_frequency",
+      "passed": true
+    },
+    {
+      "check": "T15_percentile_ties_monetary",
+      "passed": true
+    },
+    {
+      "check": "metadata",
+      "passed": true
+    },
+    {
+      "check": "repeat_deterministic",
+      "passed": true
+    },
+    {
+      "check": "snapshot_matches_function",
+      "passed": true
+    },
+    {
+      "check": "inactive_excluded_from_percentile",
+      "passed": true
+    },
+    {
+      "check": "historical_scd_attribute",
+      "passed": true
+    },
+    {
+      "check": "all_125_score_combinations_and_priority",
+      "passed": true
+    }
+  ]
+}

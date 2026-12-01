@@ -1,0 +1,147 @@
+{
+  "utc": "2026-12-01T07:38:37.441667+00:00",
+  "release": "f459c12ec7c349a8a32feb057cfdbb63",
+  "engine": "PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "checks": [
+    {
+      "check": "rfm_v1_metadata",
+      "passed": true
+    },
+    {
+      "check": "rfm_all_households",
+      "passed": true
+    },
+    {
+      "check": "rfm_identity",
+      "passed": true
+    },
+    {
+      "check": "rfm_inactive",
+      "passed": true
+    },
+    {
+      "check": "rfm_ties",
+      "passed": true
+    },
+    {
+      "check": "rfm_total_window",
+      "passed": true
+    },
+    {
+      "check": "sales_row_count",
+      "passed": true
+    },
+    {
+      "check": "rounded_sales_value",
+      "passed": true
+    },
+    {
+      "check": "mart_sales_value",
+      "passed": true
+    },
+    {
+      "check": "mart_basket_count",
+      "passed": true
+    },
+    {
+      "check": "promotion_source_count",
+      "passed": true
+    },
+    {
+      "check": "promotion_sales_value",
+      "passed": true
+    },
+    {
+      "check": "household_scd_ranges",
+      "passed": true
+    },
+    {
+      "check": "source_day_keys",
+      "passed": true
+    },
+    {
+      "check": "source_week_keys",
+      "passed": true
+    },
+    {
+      "check": "rfm_snapshot_vs_function",
+      "passed": true
+    },
+    {
+      "check": "one_current_version",
+      "passed": true
+    },
+    {
+      "check": "response_bounds",
+      "passed": true
+    },
+    {
+      "check": "file_balance",
+      "passed": true
+    },
+    {
+      "check": "fk_validated",
+      "passed": true
+    }
+  ],
+  "totals": {
+    "sales_rows": "2595732",
+    "sales_value": "8057463.08",
+    "households": "2500",
+    "baskets": "276484"
+  },
+  "rfm_reconciliation": {
+    "as_of_day": "711",
+    "window_days": "365",
+    "rule_version": "rfm_v1",
+    "households": "2500",
+    "active_households": "2479",
+    "window_sales": "4646852.62"
+  },
+  "segments": [
+    {
+      "segment": "At Risk",
+      "households": "333",
+      "monetary": "615781.35"
+    },
+    {
+      "segment": "Champions",
+      "households": "531",
+      "monetary": "2249982.70"
+    },
+    {
+      "segment": "Hibernating",
+      "households": "329",
+      "monetary": "182552.35"
+    },
+    {
+      "segment": "Inactive",
+      "households": "21",
+      "monetary": "0"
+    },
+    {
+      "segment": "Lost",
+      "households": "406",
+      "monetary": "151178.21"
+    },
+    {
+      "segment": "Loyal",
+      "households": "309",
+      "monetary": "765461.38"
+    },
+    {
+      "segment": "New",
+      "households": "52",
+      "monetary": "18245.14"
+    },
+    {
+      "segment": "Potential",
+      "households": "519",
+      "monetary": "663651.49"
+    }
+  ],
+  "source_id_checks": {
+    "source_basket_ids_with_multiple_composite_keys": 0,
+    "negative_sales_lines": 0
+  }
+}

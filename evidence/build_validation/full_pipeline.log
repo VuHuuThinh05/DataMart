@@ -1,0 +1,82 @@
+SCOPE: causal_data = first 2,000,000 records
+Other seven baseline CSVs: full source. Promotion sample is NOT representative.
+  SAMPLE causal_data: 250,000/2,000,000 records
+  SAMPLE causal_data: 500,000/2,000,000 records
+  SAMPLE causal_data: 750,000/2,000,000 records
+  SAMPLE causal_data: 1,000,000/2,000,000 records
+  SAMPLE causal_data: 1,250,000/2,000,000 records
+  SAMPLE causal_data: 1,500,000/2,000,000 records
+  SAMPLE causal_data: 1,750,000/2,000,000 records
+  SAMPLE causal_data: 2,000,000/2,000,000 records
+  SAMPLE ready: 2,000,000 records; original CSV unchanged
+raw/stg:product.csv
+  REUSE product.csv: committed raw/stg; no COPY
+DONE raw/stg:product.csv (0.0s)
+raw/stg:hh_demographic.csv
+  REUSE hh_demographic.csv: committed raw/stg; no COPY
+DONE raw/stg:hh_demographic.csv (0.0s)
+raw/stg:campaign_desc.csv
+  REUSE campaign_desc.csv: committed raw/stg; no COPY
+DONE raw/stg:campaign_desc.csv (0.0s)
+raw/stg:campaign_table.csv
+  REUSE campaign_table.csv: committed raw/stg; no COPY
+DONE raw/stg:campaign_table.csv (0.0s)
+raw/stg:coupon.csv
+  REUSE coupon.csv: committed raw/stg; no COPY
+DONE raw/stg:coupon.csv (0.0s)
+raw/stg:coupon_redempt.csv
+  REUSE coupon_redempt.csv: committed raw/stg; no COPY
+DONE raw/stg:coupon_redempt.csv (0.0s)
+raw/stg:transaction_data.csv
+  REUSE transaction_data.csv: committed raw/stg; no COPY
+DONE raw/stg:transaction_data.csv (0.0s)
+raw/stg:causal_data.csv
+  REUSE causal_data.csv: committed raw/stg; no COPY
+DONE raw/stg:causal_data.csv (0.0s)
+validate-staging
+DONE validate-staging (2.0s)
+load-dw-refresh-publish
+  DW dw.dim_product
+  DONE dw.dim_product (0.6s)
+  DW dw.dim_campaign
+  DONE dw.dim_campaign (0.0s)
+  DW dw.dim_store
+  DONE dw.dim_store (1.2s)
+  DW dw.dim_week
+  DONE dw.dim_week (0.7s)
+  DW dw.dim_day
+  DONE dw.dim_day (0.5s)
+  DW dw.dim_household
+  DONE dw.dim_household (0.7s)
+  DW dw.dim_coupon
+  DONE dw.dim_coupon (0.0s)
+  DW dw.bridge_coupon_product
+  DONE dw.bridge_coupon_product (2.4s)
+  DW dw.fact_sales
+  DONE dw.fact_sales (129.7s)
+  DW dw.fact_campaign_contact
+  DONE dw.fact_campaign_contact (0.2s)
+  DW dw.fact_coupon_redemption
+  DONE dw.fact_coupon_redemption (0.1s)
+  DW dw.fact_promotion
+  DONE dw.fact_promotion (61.3s)
+  DW dw.fact_sales
+  DONE dw.fact_sales (0.6s)
+  DW dw.fact_promotion
+  DONE dw.fact_promotion (0.2s)
+  DW dw.dim_household
+  DONE dw.dim_household (0.0s)
+Refresh demographic_history
+Refresh demographic
+Refresh contact
+Refresh redemption
+Refresh sales_detail
+Refresh basket
+Refresh sales_week_department
+Refresh household_rfm
+Refresh campaign
+Refresh campaign_phase
+Refresh promotion_keys
+Refresh promotion_sales
+DONE load-dw-refresh-publish (233.3s)
+PUBLISHED 163ce37bd36d467880ecd6c056496fa5

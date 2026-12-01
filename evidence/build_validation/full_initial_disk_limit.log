@@ -1,0 +1,88 @@
+SCOPE: causal_data = first 2,000,000 records
+Other seven baseline CSVs: full source. Promotion sample is NOT representative.
+  SAMPLE causal_data: 250,000/2,000,000 records
+  SAMPLE causal_data: 500,000/2,000,000 records
+  SAMPLE causal_data: 750,000/2,000,000 records
+  SAMPLE causal_data: 1,000,000/2,000,000 records
+  SAMPLE causal_data: 1,250,000/2,000,000 records
+  SAMPLE causal_data: 1,500,000/2,000,000 records
+  SAMPLE causal_data: 1,750,000/2,000,000 records
+  SAMPLE causal_data: 2,000,000/2,000,000 records
+  SAMPLE ready: 2,000,000 records; original CSV unchanged
+raw/stg:product.csv
+  COPY done: 92,353 rows; loading raw
+  RAW done: 92,353 rows; converting staging
+  STAGING written: 92,353 rows; validating types
+DONE raw/stg:product.csv (1.1s)
+raw/stg:hh_demographic.csv
+  COPY done: 801 rows; loading raw
+  RAW done: 801 rows; converting staging
+  STAGING written: 801 rows; validating types
+DONE raw/stg:hh_demographic.csv (0.0s)
+raw/stg:campaign_desc.csv
+  COPY done: 30 rows; loading raw
+  RAW done: 30 rows; converting staging
+  STAGING written: 30 rows; validating types
+DONE raw/stg:campaign_desc.csv (0.0s)
+raw/stg:campaign_table.csv
+  COPY done: 7,208 rows; loading raw
+  RAW done: 7,208 rows; converting staging
+  STAGING written: 7,208 rows; validating types
+DONE raw/stg:campaign_table.csv (0.1s)
+raw/stg:coupon.csv
+  COPY done: 124,548 rows; loading raw
+  RAW done: 124,548 rows; converting staging
+  STAGING written: 124,548 rows; validating types
+DONE raw/stg:coupon.csv (1.2s)
+raw/stg:coupon_redempt.csv
+  COPY done: 2,318 rows; loading raw
+  RAW done: 2,318 rows; converting staging
+  STAGING written: 2,318 rows; validating types
+DONE raw/stg:coupon_redempt.csv (0.0s)
+raw/stg:transaction_data.csv
+  COPY transaction_data.csv: 64 MiB
+  COPY transaction_data.csv: 128 MiB
+  COPY done: 2,595,732 rows; loading raw
+  RAW done: 2,595,732 rows; converting staging
+  STAGING written: 2,595,732 rows; validating types
+DONE raw/stg:transaction_data.csv (77.4s)
+raw/stg:causal_data.csv
+  COPY done: 2,000,000 rows; loading raw
+  RAW done: 2,000,000 rows; converting staging
+  STAGING written: 2,000,000 rows; validating types
+DONE raw/stg:causal_data.csv (25.1s)
+validate-staging
+DONE validate-staging (2.4s)
+load-dw-refresh-publish
+  DW dw.dim_product
+  DONE dw.dim_product (0.5s)
+  DW dw.dim_campaign
+  DONE dw.dim_campaign (0.0s)
+  DW dw.dim_store
+  DONE dw.dim_store (1.1s)
+  DW dw.dim_week
+  DONE dw.dim_week (0.9s)
+  DW dw.dim_day
+  DONE dw.dim_day (0.5s)
+  DW dw.dim_household
+  DONE dw.dim_household (0.7s)
+  DW dw.dim_coupon
+  DONE dw.dim_coupon (0.0s)
+  DW dw.bridge_coupon_product
+  DONE dw.bridge_coupon_product (2.0s)
+  DW dw.fact_sales
+Traceback (most recent call last):
+  File "/workspace/scratch/553748728289/work/MiniMart/scripts/etl.py", line 290, in <module>
+    run_pipeline(a.data_dir,a.sales_batch,a.allow_rejects,a.force,a.fail_at,a.causal_limit)
+  File "/workspace/scratch/553748728289/work/MiniMart/scripts/etl.py", line 68, in run_pipeline
+    return _run_pipeline(data_dir,sales_batch,allow_rejects,force,fail_at,causal_limit,sample)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/553748728289/work/MiniMart/scripts/etl.py", line 274, in _run_pipeline
+    with step(c,run,'load-dw-refresh-publish'):publish(c,run,manifest,fail_at)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/553748728289/work/MiniMart/scripts/etl.py", line 192, in publish
+    c.execute(statement)
+  File "/home/agent/.local/lib/python3.12/site-packages/psycopg/connection.py", line 304, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.DiskFull: could not extend file "base/32794/33623": No space left on device
+HINT:  Check free disk space.
