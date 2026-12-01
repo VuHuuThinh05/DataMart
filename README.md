@@ -152,9 +152,9 @@ Các thư mục như `fixtures/` và `backups/` được tạo khi chạy kiểm
 
 | Thành viên | Phân công |
 |---|---|
-| Phạm Minh Khánh | Thiết kế kho dữ liệu, DDL và ràng buộc, ERD, SCD Type 2; thiết kế thí nghiệm phân vùng và chỉ mục (BM02/BM03) |
-| Nguyễn Thanh Lam | Đề xuất nghiệp vụ, khảo sát dữ liệu, xác định grain và nguồn gốc dữ liệu, tiêu chí kiểm thử; đặc tả RFM |
-| Nguyễn Hải Long | ETL, tích hợp pipeline, kiểm tra dữ liệu và vận hành theo lô |
-| Vũ Hữu Thịnh — B23DCKD066 | Data Mart, SQL KPI, phân tích và dashboard, trang chất lượng dữ liệu, cache/công bố; thí nghiệm materialized view (BM01) |
+| Phạm Minh Khánh - B23DCKD034| Thiết kế kho dữ liệu, DDL và ràng buộc, ERD, SCD Type 2; thiết kế thí nghiệm phân vùng và chỉ mục (BM02/BM03) |
+| Nguyễn Thanh Lam - B23DCKD036| Đề xuất nghiệp vụ, khảo sát dữ liệu, xác định grain và nguồn gốc dữ liệu, tiêu chí kiểm thử; đặc tả RFM |
+| Nguyễn Hải Long - B23DCKD038 | ETL, tích hợp pipeline, kiểm tra dữ liệu và vận hành theo lô |
+| Vũ Hữu Thịnh - B23DCKD066 | Data Mart, SQL KPI, phân tích và dashboard, trang chất lượng dữ liệu, cache/công bố; thí nghiệm materialized view (BM01) |
 
-Mã nguồn được tổ chức theo chức năng dùng chung cho nhóm, không tách thư mục theo tên thành viên.
+
